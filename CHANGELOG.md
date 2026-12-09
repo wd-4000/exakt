@@ -1,6 +1,15 @@
 # Changelog
 
 
+## v0.0.94
+
+[compare changes](https://github.com/wd-4000/exakt/compare/v0.0.93...v0.0.94)
+
+### Chore
+
+- Update nuxt to 4.7.1 ([e64678c](https://github.com/wd-4000/exakt/commit/e64678c))
+- Add dependabot ([481eb7c](https://github.com/wd-4000/exakt/commit/481eb7c))
+
 ## v0.0.93
 
 [compare changes](https://github.com/wd-4000/exakt/compare/v0.0.92...v0.0.93)
