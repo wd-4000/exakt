@@ -388,16 +388,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clack/core@npm:1.5.1":
-  version: 1.5.1
-  resolution: "@clack/core@npm:1.5.1"
-  dependencies:
-    fast-wrap-ansi: "npm:^0.2.0"
-    sisteransi: "npm:^1.0.5"
-  checksum: 10/2bd9f8ae5b756e13ee73da37b7afe29987aa43ffc0b892669eed46194a708ccc3f368a41067bf09a8072ffac5ff8ca5f074a6a3d067543e1cbf8edc4ee6e1581
-  languageName: node
-  linkType: hard
-
 "@clack/core@npm:1.6.0":
   version: 1.6.0
   resolution: "@clack/core@npm:1.6.0"
@@ -409,19 +399,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clack/prompts@npm:1.8.1":
-  version: 1.8.1
-  resolution: "@clack/prompts@npm:1.8.1"
-  dependencies:
-    "@clack/core": "npm:1.5.1"
-    fast-string-width: "npm:^3.0.2"
-    fast-wrap-ansi: "npm:^0.2.0"
-    sisteransi: "npm:^1.0.5"
-  checksum: 10/fb4f920dc0caf054f4fa3d611dc82979e80518c09dd961996cab7aec5866bcf5359b63e60881506c84089c4ede8686965946db6195116d41ed8cba3fdfdabc8a
-  languageName: node
-  linkType: hard
-
-"@clack/prompts@npm:^1.7.0, @clack/prompts@npm:^1.9.0":
+"@clack/prompts@npm:1.9.0, @clack/prompts@npm:^1.7.0, @clack/prompts@npm:^1.9.0":
   version: 1.9.0
   resolution: "@clack/prompts@npm:1.9.0"
   dependencies:
@@ -1435,7 +1413,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/kit@npm:4.7.1, @nuxt/kit@npm:^4.5.1, @nuxt/kit@npm:^4.6.1, @nuxt/kit@npm:^4.6.3, @nuxt/kit@npm:^4.6.4, @nuxt/kit@npm:^4.7.1":
+"@nuxt/kit@npm:4.7.1, @nuxt/kit@npm:^4.5.1, @nuxt/kit@npm:^4.6.1, @nuxt/kit@npm:^4.6.4, @nuxt/kit@npm:^4.7.1":
   version: 4.7.1
   resolution: "@nuxt/kit@npm:4.7.1"
   dependencies:
@@ -1653,32 +1631,33 @@ __metadata:
   linkType: hard
 
 "@nuxt/test-utils@npm:^4.0.0, @nuxt/test-utils@npm:^4.3.4":
-  version: 4.4.0
-  resolution: "@nuxt/test-utils@npm:4.4.0"
+  version: 4.5.0
+  resolution: "@nuxt/test-utils@npm:4.5.0"
   dependencies:
-    "@clack/prompts": "npm:1.8.1"
+    "@clack/prompts": "npm:1.9.0"
     "@nuxt/devtools-kit": "npm:^3.4.4"
-    "@nuxt/kit": "npm:^4.6.3"
+    "@nuxt/kit": "npm:^4.7.1"
     consola: "npm:^3.4.2"
     defu: "npm:^6.1.7"
     exsolve: "npm:^1.2.0"
-    fake-indexeddb: "npm:^6.2.7"
+    fake-indexeddb: "npm:^6.2.9"
     get-port-please: "npm:^3.2.0"
     magic-string: "npm:^1.4.5"
     ofetch: "npm:^1.5.1"
     oxc-walker: "npm:^1.1.1"
-    package-manager-detector: "npm:^1.9.0"
+    package-manager-detector: "npm:^1.10.0"
     pathe: "npm:^2.0.3"
     perfect-debounce: "npm:^2.1.0"
     radix3: "npm:^1.1.2"
     std-env: "npm:^4.3.0"
-    tinyexec: "npm:^1.3.1"
+    tinyexec: "npm:^1.5.1"
     ufo: "npm:^1.6.4"
     unplugin: "npm:^3.7.0"
     vitest-environment-nuxt: "npm:2.0.0"
   peerDependencies:
     "@cucumber/cucumber": ">=11.0.0"
     "@jest/globals": ">=30.0.0"
+    "@nuxt/schema": ^3.21.0 || ^4.0.0 || ^5.0.0-0
     "@playwright/test": ^1.43.1
     "@testing-library/vue": ^8.0.1
     "@vue/test-utils": ^2.4.2
@@ -1687,12 +1666,16 @@ __metadata:
     jsdom: ">=27.4.0"
     nuxt: ^3.21.0 || ^4.0.0 || ^5.0.0-0
     playwright-core: ^1.43.1
+    vite: ^6.0.0 || ^7.0.0 || ^8.0.0
     vitest: ^4.0.2 || ^5.0.0
     vue: ^3.5.0
+    vue-router: ^4.0.0 || ^5.0.0
   peerDependenciesMeta:
     "@cucumber/cucumber":
       optional: true
     "@jest/globals":
+      optional: true
+    "@nuxt/schema":
       optional: true
     "@playwright/test":
       optional: true
@@ -1712,9 +1695,13 @@ __metadata:
       optional: true
     playwright-core:
       optional: true
+    vite:
+      optional: true
     vitest:
       optional: true
-  checksum: 10/37f5080723b2fb6ba6ffe632f15de41a3cdfd00e3adea9bfd82d12e3633f03335084fd6250f24c7fd3332a44b06379478208587a353aec3c1612fa8d31662701
+    vue-router:
+      optional: true
+  checksum: 10/af72e5fb8242f9fe3d75f664e2c1f87cc8066ddb6a25a993989a96b98ec8d9c1324b5d5e4109cd0f913f61e10ea2e68f16456744d558c80b8763fead2c6fdd4a
   languageName: node
   linkType: hard
 
@@ -2651,11 +2638,11 @@ __metadata:
   linkType: hard
 
 "@types/node@npm:^26.6.5":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10/684887f6f6d1fec32605d9707a11614ededc482b270708d7da0aad6ef2a8641d3aad52c060178450373f88d770743cd43f0d43f9d977da6813b020639e800f58
+  checksum: 10/118a36a9f5d69ca8b2d4e7ced7ea3c79d283f6be064da4775235c7bc0917cb44257be1d4e75811da494a7434e52a7c687a0c1513b01ddd4197385e2ce1f40fe2
   languageName: node
   linkType: hard
 
@@ -5024,7 +5011,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-scope@npm:^8.2.0 || ^9.0.0, eslint-scope@npm:^9.1.2":
+"eslint-scope@npm:^8.2.0 || ^9.0.0":
   version: 9.1.2
   resolution: "eslint-scope@npm:9.1.2"
   dependencies:
@@ -5033,6 +5020,16 @@ __metadata:
     esrecurse: "npm:^4.3.0"
     estraverse: "npm:^5.2.0"
   checksum: 10/d102a22525020be99a6897c0d5570b16a387b251e661ba70cedb4f983536d5acd45b9ea2ee05b63ab04f6c35e4f2ed00a113d1c6fb5f61ff879d92e46d0c2f15
+  languageName: node
+  linkType: hard
+
+"eslint-scope@npm:^9.1.3":
+  version: 9.1.3
+  resolution: "eslint-scope@npm:9.1.3"
+  dependencies:
+    "@types/estree": "npm:^1.0.8"
+    estraverse: "npm:^5.2.0"
+  checksum: 10/5162abb4756aafe9dabbaa1252fd39a899c21ff7922335773d0109a1850e6c668456e19abd2b213864fe2562272e5b01a955a46d6fa10eac91f6470cff61586f
   languageName: node
   linkType: hard
 
@@ -5070,8 +5067,8 @@ __metadata:
   linkType: hard
 
 "eslint@npm:^10.13.0":
-  version: 10.16.0
-  resolution: "eslint@npm:10.16.0"
+  version: 10.17.0
+  resolution: "eslint@npm:10.17.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
@@ -5087,7 +5084,7 @@ __metadata:
     cross-spawn: "npm:^7.0.6"
     debug: "npm:^4.3.2"
     escape-string-regexp: "npm:^4.0.0"
-    eslint-scope: "npm:^9.1.2"
+    eslint-scope: "npm:^9.1.3"
     eslint-visitor-keys: "npm:^5.0.1"
     espree: "npm:^11.2.0"
     esquery: "npm:^1.7.0"
@@ -5110,7 +5107,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10/b7ff67a08189f30b650aca1aa8b39c8a466b502c293fe0e701706963868ab2f393126ab4b948baab7a44c92490a723b3d6227e3f2adb5ba142ce865eb6ee8348
+  checksum: 10/e7774b63342b83e00456eea974b6df450642438301ef67687d061577de04e8ec7b9a3e1f9a16aff04efd7ddfe8ec0eace4146af6258204a53b1a9b04a2755e5a
   languageName: node
   linkType: hard
 
@@ -5268,7 +5265,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fake-indexeddb@npm:^6.2.7":
+"fake-indexeddb@npm:^6.2.9":
   version: 6.2.9
   resolution: "fake-indexeddb@npm:6.2.9"
   checksum: 10/bc9d76ef6d7cfdbdf5368b71c6457feed46269741979ef7a55e05b6188af1747f81fd2fb6506bb5662db9c883c546f4f96203a7cabd9f98ac436dda2db2a7b22
@@ -6504,9 +6501,9 @@ __metadata:
   linkType: hard
 
 "material-symbols@npm:latest":
-  version: 0.50.0
-  resolution: "material-symbols@npm:0.50.0"
-  checksum: 10/f6987ce1aaade8240f19591475101cc88c9b4088f910327c602c4abbfe6ee91d9cea21a078bdf950f89b2d27513be0f0bd95ddf865d688c282aa2cee72ff8f5a
+  version: 0.51.0
+  resolution: "material-symbols@npm:0.51.0"
+  checksum: 10/a2249da22a4bd22e0baa76ce8b261bb2be385c849648be975a449802cae8183c67c202db0bebcfa74e79848353e270b1f314f375c6f8be66abc523d22e4c64cf
   languageName: node
   linkType: hard
 
@@ -7273,7 +7270,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"package-manager-detector@npm:^1.8.0, package-manager-detector@npm:^1.9.0":
+"package-manager-detector@npm:^1.10.0, package-manager-detector@npm:^1.8.0, package-manager-detector@npm:^1.9.0":
   version: 1.10.0
   resolution: "package-manager-detector@npm:1.10.0"
   checksum: 10/c1979a1b9f958a3477f161ca2333868c0e27a2dd88ea06ada6514882721aec9aee64946fb56ace6dc5f12fdbc38a6216d889ccbf008751f5879a3c747727f6e5
@@ -8715,13 +8712,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sisteransi@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "sisteransi@npm:1.0.5"
-  checksum: 10/aba6438f46d2bfcef94cf112c835ab395172c75f67453fe05c340c770d3c402363018ae1ab4172a1026a90c47eaccf3af7b6ff6fa749a680c2929bd7fa2b37a4
-  languageName: node
-  linkType: hard
-
 "sisteransi@npm:^2.0.0":
   version: 2.0.1
   resolution: "sisteransi@npm:2.0.1"
@@ -9107,7 +9097,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.2.4, tinyexec@npm:^1.3.1, tinyexec@npm:^1.4.0":
+"tinyexec@npm:^1.2.4, tinyexec@npm:^1.3.1, tinyexec@npm:^1.4.0, tinyexec@npm:^1.5.1":
   version: 1.5.1
   resolution: "tinyexec@npm:1.5.1"
   checksum: 10/8a671938a09864f27ba67a8485f6bb36688af6e8f9f8235b3b5ba6749ff2bbb3c36b15d2ba9861d6eb84e1f77e517adbe4c8864ecff0e72ef07bd566f0385f15
