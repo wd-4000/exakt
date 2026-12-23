@@ -29,7 +29,7 @@
     "fontverter": "^2.0.0",
     "harfbuzzjs": "^1.6.3",
     "material-symbols": "latest",
-    "sass-embedded": "^1.105.2"
+    "sass-embedded": "^2.2.0"
   },
   "devDependencies": {
     "@nuxt/eslint": "1.17.0",
