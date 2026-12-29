@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v0.0.95
+
+[compare changes](https://github.com/wd-4000/exakt/compare/v0.0.93...v0.0.95)
+
+### Chore
+
+- Update nuxt to 4.7.1 ([e64678c](https://github.com/wd-4000/exakt/commit/e64678c))
+- Add dependabot ([481eb7c](https://github.com/wd-4000/exakt/commit/481eb7c))
+- **deps-dev:** Bump vitest from 4.1.12 to 5.1.2 in the npm group ([0491761](https://github.com/wd-4000/exakt/commit/0491761))
+- **release:** V0.0.94 ([110a93b](https://github.com/wd-4000/exakt/commit/110a93b))
+- Bump deps ([04a5d49](https://github.com/wd-4000/exakt/commit/04a5d49))
+
 ## v0.0.94
 
 [compare changes](https://github.com/wd-4000/exakt/compare/v0.0.93...v0.0.94)
