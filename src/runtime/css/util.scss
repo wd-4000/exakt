@@ -7,56 +7,56 @@ $directions: (
 
 @for $i from 0 through 6 {
   @each $name, $direction in $directions {
-    .m#{$name}-#{$i} {
+    .m#{$name}-#{$i}:not(:empty) {
       margin-#{$direction}: #{0.2rem * $i};
     }
-    .nm#{$name}-#{$i} {
+    .nm#{$name}-#{$i}:not(:empty) {
       margin-#{$direction}: #{-0.2rem * $i};
     }
   }
 
-  .my-#{$i} {
+  .my-#{$i}:not(:empty) {
     margin-top: #{0.2rem * $i};
     margin-bottom: #{0.2rem * $i};
   }
 
-  .nmy-#{$i} {
+  .nmy-#{$i}:not(:empty) {
     margin-top: #{-0.2rem * $i};
     margin-bottom: #{-0.2rem * $i};
   }
 
-  .mx-#{$i} {
+  .mx-#{$i}:not(:empty) {
     margin-left: #{0.2rem * $i};
     margin-right: #{0.2rem * $i};
   }
 
-  .nmy-#{$i} {
+  .nmy-#{$i}:not(:empty) {
     margin-left: #{-0.2rem * $i};
     margin-right: #{-0.2rem * $i};
   }
 
 
-  .ma-#{$i} {
+  .ma-#{$i}:not(:empty) {
     margin: #{0.2rem * $i} !important;
   }
 
   @each $name, $direction in $directions {
-    .p#{$name}-#{$i} {
+    .p#{$name}-#{$i}:not(:empty) {
       padding-#{$direction}: #{0.2rem * $i};
     }
   }
 
-  .py-#{$i} {
+  .py-#{$i}:not(:empty) {
     padding-top: #{0.2rem * $i};
     padding-bottom: #{0.2rem * $i};
   }
 
-  .px-#{$i} {
+  .px-#{$i}:not(:empty) {
     padding-left: #{0.2rem * $i};
     padding-right: #{0.2rem * $i};
   }
 
-  .pa-#{$i} {
+  .pa-#{$i}:not(:empty) {
     padding: #{0.2rem * $i} !important;
   }
 
